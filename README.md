@@ -10,7 +10,7 @@ I'm passionate about creating clean, responsive web interfaces. Currently studyi
 
 - 🎓 **BS Computer Science** | NFC-IET Multan
 - 💻 **Specialization** | Frontend Development with React
-- 🚀 **Currently Learning** | Backend (Node.js, Express, MongoDB)
+- 🚀 **Currently Learning** | Javascript,Backend (Node.js, Express, MongoDB)
 - 📍 **Based in** | Pakistan
 - 📧 **Reach me** | iqramawan6333@gmail.com
 
