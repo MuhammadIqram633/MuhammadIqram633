@@ -84,24 +84,71 @@ I am a Computer Science student with a strong interest in web development, softw
 
 ## Certifications
 
-<p align="center">
+<div align="center">
+
+<img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+
+<br><br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>Start Writing Prompts like a Pro</h3>
+
+<b>Issued by:</b> Google<br>
+<b>Platform:</b> Coursera<br>
+<b>Category:</b> AI & Prompt Engineering
+
+<br>
 
 <a href="https://coursera.org/verify/NBSJXB0V73ZE">
-  <img src="https://img.shields.io/badge/Google-Start_Writing_Prompts_Like_a_Pro-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
 </a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>Design Prompts for Everyday Work Tasks</h3>
+
+<b>Issued by:</b> Google<br>
+<b>Platform:</b> Coursera<br>
+<b>Category:</b> AI & Prompt Engineering
+
+<br>
 
 <a href="https://coursera.org/verify/F3BWGSFTA1UO">
-  <img src="https://img.shields.io/badge/Google-Design_Prompts_for_Everyday_Work_Tasks-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
 </a>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
+
+<h3>Use AI as a Creative or Expert Partner</h3>
+
+<b>Issued by:</b> Google<br>
+<b>Platform:</b> Coursera<br>
+<b>Category:</b> AI & Creative Productivity
+
+<br>
 
 <a href="https://coursera.org/verify/JOUTJI1IWILU">
-  <img src="https://img.shields.io/badge/Google-Use_AI_as_a_Creative_or_Expert_Partner-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
 </a>
 
-</p>
+</td>
+</tr>
+</table>
 
----
+<a href="https://github.com/MuhammadIqram633/Professional-Certifications">
+<img src="https://img.shields.io/badge/View_All_Certifications-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
+</div>
 ## Currently Learning
 
 - Full Stack Web Development
