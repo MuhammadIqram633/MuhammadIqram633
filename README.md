@@ -1,21 +1,18 @@
 <!-- Animated Header -->
-
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Muhammad%20Iqram&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200&section=header&text=Muhammad%20Iqram&fontSize=45&fontColor=ffffff&animation=fadeIn" alt="Muhammad Iqram"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MuhammadIqram633">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Developer;Web+Development+%26+AI+Tools"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Developer;Web+Development+%26+AI+Tools" alt="Computer Science Student"/>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-iqram-a886a737a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:iqramawan6333@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -36,7 +33,7 @@ I am a Computer Science student with a strong interest in web development, softw
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,cs,dotnet,mysql,git,github&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,cs,dotnet,mysql,git,github&theme=dark" alt="Technology stack"/>
 </p>
 
 ---
@@ -67,15 +64,11 @@ I am a Computer Science student with a strong interest in web development, softw
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3>Library Management System</h3>
       <p>A Blazor-based academic project for managing books, students and library transactions.</p>
       <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Development Focus</h3>
-      <p>Building practical web applications with responsive interfaces and database integration.</p>
     </td>
   </tr>
 </table>
@@ -84,71 +77,33 @@ I am a Computer Science student with a strong interest in web development, softw
 
 ## Certifications
 
-<div align="center">
+### Google Prompting Essentials
 
-<img src="https://img.shields.io/badge/Google%20Prompting%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<p align="center">
+  <a href="https://coursera.org/verify/specialization/DHH5CVY0MK15">
+    <img src="https://raw.githubusercontent.com/MuhammadIqram633/Professional-Certifications/main/Google-Prompting-Essentials/Google%20Prompting%20Essentials%20Specialization.png" width="550" alt="Verify Google Prompting Essentials Specialization on Coursera"/>
+  </a>
+</p>
 
-<br><br>
+<p align="center">
+  <b>Provider:</b> Google |
+  <b>Platform:</b> Coursera<br>
+  <b>Courses Completed:</b> 4/4
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://coursera.org/verify/specialization/DHH5CVY0MK15">🔗 Verify Specialization</a> |
+  <a href="https://github.com/MuhammadIqram633/Professional-Certifications/tree/main/Google-Prompting-Essentials">📂 Explore All 4 Courses</a>
+</p>
 
-<h3>Start Writing Prompts like a Pro</h3>
+<p align="center">
+  <a href="https://github.com/MuhammadIqram633/Professional-Certifications">
+    <img src="https://img.shields.io/badge/View_All_Certifications-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All Certifications"/>
+  </a>
+</p>
 
-<b>Issued by:</b> Google<br>
-<b>Platform:</b> Coursera<br>
-<b>Category:</b> AI & Prompt Engineering
+---
 
-<br>
-
-<a href="https://coursera.org/verify/NBSJXB0V73ZE">
-<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Design Prompts for Everyday Work Tasks</h3>
-
-<b>Issued by:</b> Google<br>
-<b>Platform:</b> Coursera<br>
-<b>Category:</b> AI & Prompt Engineering
-
-<br>
-
-<a href="https://coursera.org/verify/F3BWGSFTA1UO">
-<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" valign="top">
-
-<h3>Use AI as a Creative or Expert Partner</h3>
-
-<b>Issued by:</b> Google<br>
-<b>Platform:</b> Coursera<br>
-<b>Category:</b> AI & Creative Productivity
-
-<br>
-
-<a href="https://coursera.org/verify/JOUTJI1IWILU">
-<img src="https://img.shields.io/badge/Verify_Certificate-0A66C2?style=flat-square&logo=coursera&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<a href="https://github.com/MuhammadIqram633/Professional-Certifications">
-<img src="https://img.shields.io/badge/View_All_Certifications-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
 ## Currently Learning
 
 - Full Stack Web Development
@@ -159,5 +114,5 @@ I am a Computer Science student with a strong interest in web development, softw
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=100&section=footer" alt="Footer"/>
 </p>
