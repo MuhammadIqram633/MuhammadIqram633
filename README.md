@@ -80,7 +80,7 @@ I am a Computer Science student with a strong interest in web development, softw
 ### Google Prompting Essentials
 
 <p align="center">
-  <a href="https://github.com/MuhammadIqram633/Professional-Certifications/tree/main/Google-Prompting-Essentials">
+  <a href="https://github.com/MuhammadIqram633/Professional-Certifications/tree/main/Google-Prompting-Essentials#readme">
     <img src="https://raw.githubusercontent.com/MuhammadIqram633/Professional-Certifications/main/Google-Prompting-Essentials/Google%20Prompting%20Essentials%20Specialization.png" width="550" alt="Explore Google Prompting Essentials certificates"/>
   </a>
 </p>
@@ -92,7 +92,7 @@ I am a Computer Science student with a strong interest in web development, softw
 </p>
 
 <p align="center">
-  <a href="https://github.com/MuhammadIqram633/Professional-Certifications/tree/main/Google-Prompting-Essentials">
+  <a href="https://github.com/MuhammadIqram633/Professional-Certifications/tree/main/Google-Prompting-Essentials#readme">
     📂 Explore All 4 Courses
   </a>
 </p>
